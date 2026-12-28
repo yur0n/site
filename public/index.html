@@ -592,6 +592,7 @@
     max-height: 60vh;
   }
   .term-dock.open { transform: translateY(0); }
+  .term-dock[hidden] { display: none; }
   [data-theme="brutal"] .term-dock { border-top-width: 2px; }
 
   .term-bar {
@@ -982,8 +983,8 @@
   </div>
 </div>
 
-<!-- Interactive terminal dock -->
-<div class="term-dock" id="term">
+<!-- Interactive terminal dock. Hidden for now: remove `hidden` to bring it back -->
+<div class="term-dock" id="term" hidden>
   <div class="term-bar" id="term-bar">
     <div class="left">
       <div class="lights"><span></span><span></span><span></span></div>
@@ -1404,6 +1405,7 @@ form.addEventListener('submit', async (e) => {
 
   // Global toggle: backtick
   window.addEventListener('keydown', e => {
+    if (term.hidden) return;
     const inField = ['INPUT','TEXTAREA'].includes(document.activeElement?.tagName);
     if (e.key === '`' && !inField) { e.preventDefault(); toggle(); }
     else if (e.key === '`' && document.activeElement === input) { e.preventDefault(); close(); }
@@ -1442,9 +1444,5 @@ window.addEventListener('message', e => {
 window.parent.postMessage({ type: '__edit_mode_available' }, '*');
 
 </script>
-
-<script src="https://ai-estimator.bestmoverscrm.com/embed.js"
-        data-company="saas-api-movers" async></script>
-
 </body>
 </html>
