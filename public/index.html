@@ -3,7 +3,12 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Yuri Bilyk — Backend Developer</title>
+<title>Yuri Bilyk, Senior Backend Engineer</title>
+<meta name="description" content="Senior backend engineer: Node.js, TypeScript, AWS, Go and AI integrations. Order management and ERP platforms, payments, real-time services." />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<meta name="theme-color" content="#0a0c18" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
@@ -359,7 +364,7 @@
     transition: max-height .35s ease, margin-top .35s ease;
   }
   .job.open .body ul {
-    max-height: 600px;
+    max-height: 1400px;
     margin-top: 4px;
   }
   .job .body li {
@@ -377,6 +382,19 @@
     font-size: 12px;
     top: 5px;
   }
+  .job .body li a.ext {
+    color: var(--ink);
+    text-decoration: none;
+    border-bottom: 1px solid var(--accent);
+    transition: color .15s ease;
+  }
+  .job .body li a.ext span {
+    font-family: var(--mono);
+    font-size: 11px;
+    color: var(--accent);
+    margin-left: 2px;
+  }
+  .job .body li a.ext:hover { color: var(--accent); }
   .job .body .stack {
     font-family: var(--mono);
     font-size: 11.5px;
@@ -722,9 +740,9 @@
       <span>·</span>
       <span>Remote · EU</span>
     </div>
-    <h1>Backend developer<br>building <em>scalable systems</em><br>that don't fall over.</h1>
+    <h1>Backend engineer<br>building <em>scalable systems</em><br>that don't fall over.</h1>
     <p class="lede">
-      Six years designing the quiet half of products — APIs, queues, databases, the parts users never see but always feel. Lately: Node / NestJS, AWS, PostgreSQL, and the occasional serverless adventure.
+      Six years designing the quiet half of products: APIs, queues, databases, integrations, the parts users never see but always feel. Lately: Node and TypeScript, AWS infrastructure as code, a bit of Go, and AI features that actually run in production.
     </p>
     <div class="hero-meta">
       <div class="meta-item"><div class="label">Based</div><div class="val">Remote · EU</div></div>
@@ -741,7 +759,10 @@
       <span class="num">/01</span>
     </div>
     <p>
-      I build the backends for retail platforms, trading systems, CRMs, and a handful of products that involve a lot of money moving carefully between places. My favourite problems are the boring-looking ones: <span class="hl">data consistency, query performance, order lifecycles</span> — the things that only get noticed when they break.
+      I build the backends for retail platforms, trading systems, CRMs, and a handful of products that involve a lot of money moving carefully between places. For the past year I've been the sole backend engineer of an order management and ERP platform for <span class="hl">Ace Hardware</span> stores in the US: integrations with systems that have no API, a POS sync agent in Go, AWS infrastructure from scratch, and AI product search.
+    </p>
+    <p>
+      My favourite problems are the boring-looking ones: <span class="hl">data consistency, query performance, order lifecycles</span>. The things that only get noticed when they break.
     </p>
     <p>
       Before engineering I ran a YouTube channel with 70K subscribers and 100M total views. Turns out shipping videos on a schedule is decent preparation for shipping services on a schedule. Both require you to care about the thing nobody sees: the pipeline.
@@ -767,7 +788,7 @@
       <dt>Languages</dt>
       <dd>
         <span class="chip">TypeScript</span><span class="chip">JavaScript</span>
-        <span class="chip minor">Go</span><span class="chip minor">Python</span>
+        <span class="chip">Go</span><span class="chip minor">Python</span>
       </dd>
       <dt>Node</dt>
       <dd>
@@ -776,23 +797,41 @@
       </dd>
       <dt>Databases</dt>
       <dd>
-        <span class="chip">PostgreSQL</span><span class="chip">MySQL</span>
+        <span class="chip">PostgreSQL</span><span class="chip">MySQL/MariaDB</span>
         <span class="chip">MongoDB</span><span class="chip">Redis</span>
+        <span class="chip">Algolia</span>
         <span class="chip minor">Elasticsearch</span><span class="chip minor">DynamoDB</span>
         <span class="chip minor">Supabase</span><span class="chip minor">Firebase</span>
       </dd>
       <dt>ORM</dt>
       <dd>
-        <span class="chip">Prisma</span><span class="chip">TypeORM</span>
-        <span class="chip">Sequelize</span><span class="chip">Mongoose</span>
+        <span class="chip">TypeORM</span><span class="chip">Drizzle</span>
+        <span class="chip">Prisma</span><span class="chip">Sequelize</span>
+        <span class="chip">Mongoose</span><span class="chip minor">GORM</span>
       </dd>
       <dt>Cloud / infra</dt>
       <dd>
-        <span class="chip">AWS</span><span class="chip">Lambda</span>
-        <span class="chip">ECS</span><span class="chip">Fargate</span>
-        <span class="chip">S3</span><span class="chip">SQS/SNS</span>
-        <span class="chip">DigitalOcean</span>
+        <span class="chip">AWS</span><span class="chip">CDK</span>
+        <span class="chip">Lambda</span><span class="chip">ECS</span>
+        <span class="chip">Fargate</span><span class="chip">S3</span>
+        <span class="chip">IoT Core</span><span class="chip">Secrets Manager</span>
+        <span class="chip">Cloudflare Workers</span><span class="chip">DigitalOcean</span>
         <span class="chip minor">Azure</span><span class="chip minor">GCP</span>
+      </dd>
+      <dt>AI / LLM</dt>
+      <dd>
+        <span class="chip">RAG</span><span class="chip">Hybrid search</span>
+        <span class="chip">Embeddings</span><span class="chip">Vector indexes</span>
+        <span class="chip">AWS Bedrock</span><span class="chip">OpenAI</span>
+        <span class="chip">Anthropic</span><span class="chip">Gemini</span>
+        <span class="chip">Vision + LLM pipelines</span>
+      </dd>
+      <dt>Local models</dt>
+      <dd>
+        <span class="chip">Qwen3</span><span class="chip">Qwen3-Coder</span>
+        <span class="chip">FLUX</span><span class="chip">Wan 2.x</span>
+        <span class="chip">Speech-to-text</span><span class="chip">ComfyUI</span>
+        <span class="chip">LM Studio</span><span class="chip">llama.cpp</span>
       </dd>
       <dt>Containers</dt>
       <dd>
@@ -802,34 +841,38 @@
       </dd>
       <dt>CI / CD</dt>
       <dd>
-        <span class="chip">GitLab CI</span><span class="chip">GitHub Actions</span>
-        <span class="chip minor">Jenkins</span>
+        <span class="chip">GitHub Actions</span><span class="chip">GitLab CI</span>
+        <span class="chip">Bitbucket Pipelines</span><span class="chip minor">Jenkins</span>
       </dd>
       <dt>Messaging</dt>
       <dd>
-        <span class="chip">RabbitMQ</span><span class="chip">WebSocket</span>
-        <span class="chip">SSE</span><span class="chip">Telegram Bot API</span>
+        <span class="chip">SQS/SNS</span><span class="chip">RabbitMQ</span>
+        <span class="chip">BullMQ</span><span class="chip">MQTT</span>
+        <span class="chip">WebSocket</span><span class="chip">SSE</span>
+        <span class="chip">Telegram Bot API</span>
       </dd>
-      <dt>Monitoring</dt>
+      <dt>Testing / monitoring</dt>
       <dd>
-        <span class="chip">Sentry</span><span class="chip">New Relic</span>
-        <span class="chip">CloudWatch</span>
+        <span class="chip">Vitest</span><span class="chip">Jest</span>
+        <span class="chip">Load tests</span><span class="chip">Sentry</span>
+        <span class="chip">New Relic</span><span class="chip">CloudWatch</span>
       </dd>
       <dt>Web servers</dt>
       <dd>
         <span class="chip">Nginx</span><span class="chip">Traefik</span>
         <span class="chip">Caddy</span><span class="chip">API Gateway</span>
       </dd>
-      <dt>Auth / misc</dt>
+      <dt>Auth / payments</dt>
       <dd>
         <span class="chip">OAuth</span><span class="chip">JWT</span>
-        <span class="chip">Stripe</span><span class="chip">Jest</span>
-        <span class="chip">Swagger</span>
+        <span class="chip">2FA/OTP</span><span class="chip">RBAC</span>
+        <span class="chip">Multi-tenancy</span><span class="chip">Stripe</span>
+        <span class="chip">OpenAPI/Swagger</span>
       </dd>
       <dt>Frontend</dt>
       <dd>
-        <span class="chip">React</span><span class="chip">WebExtensions</span>
-        <span class="chip minor">Next.js</span><span class="chip minor">Vue</span>
+        <span class="chip">React</span><span class="chip">WebExtensions (MV3)</span>
+        <span class="chip minor">Vue</span><span class="chip minor">Next.js</span>
       </dd>
     </dl>
   </section>
@@ -961,63 +1004,71 @@ const JOBS = [
   {
     when: "Jul 2025 — Now",
     co: "IT Dev Group",
-    role: "Backend Developer",
-    tag: "Retail & multi-channel sales platform",
+    role: "Senior Backend Engineer",
+    tag: "Order management & ERP for Ace Hardware stores (US)",
     bullets: [
-      "Large-scale backend handling orders, inventory, pricing, taxes, integrations",
-      "Business-critical logic for order lifecycle, synchronization, and data consistency across sources",
-      "Owned CI/CD pipelines across services"
+      "Sole backend engineer for the past year: orders, inventory, pricing, taxes, payments and POS integration across 40+ API domains",
+      "Ace Hardware integration with no public API: scheduled Lambdas log into the Ace retailer portal, import online orders for each store and push status changes back",
+      "Eagle POS integration: item and transaction imports, real-time prices from the store database, payment tracking and batched sync",
+      "AWS infrastructure from scratch with CDK, plus a monorepo of production Lambdas for inventory sync, notifications, PDF generation and reminders",
+      "AI product search: hybrid lexical and semantic retrieval with AWS Bedrock embeddings and a MariaDB vector index, so staff find products by description instead of SKU",
+      "Go desktop agent for Windows (tray app, auto-update, installer) that links the cloud and each store's POS both ways over AWS IoT with no inbound ports: the server queries the POS database and sends transactions for import",
+      "POS payment reconciliation: a background watcher detects payments made in the POS and updates orders, with leases across instances and guards against stale POS responses",
+      "Stripe payments end to end and a public Partner API for third-party order integrations",
+      "Also: a real-time truck tracking service and an AI inventory analyzer (vision and LLM pipeline) for a moving-company SaaS CRM"
     ],
-    stack: "Express.js · MySQL · AWS Lambda · EC2 · Algolia · Stripe · Serverless Framework"
+    stack: "TypeScript · Express · Fastify · MySQL/MariaDB · PostgreSQL · AWS (CDK, Lambda, ECS, SQS, S3, IoT Core, Bedrock) · Go · Stripe · Algolia · Redis"
   },
   {
     when: "Aug 2024 — Jul 2025",
-    co: "idevone",
+    co: "Oravone",
     role: "Backend Developer",
-    tag: "Three products: Web3 trading · CRM · AI chat",
+    tag: "Three products: CRM · Web3 trading · AI chat",
     bullets: [
-      "Web3 trading platform — scalable architecture, robust auth, Lambda for peak-traffic scaling",
-      "Microservices economic CRM for finances, advertising, and stats + Telegram/Jira features",
-      "Multi-assistant AI chat platform supporting seamless interactions across categories"
+      "Marketing and finance CRM: NestJS microservices in an Nx monorepo, communicating over RabbitMQ; Telegram and Jira integrations; query optimization",
+      "Web3 trading platform: scalable architecture, standalone auth service, AWS Lambda for peak-traffic scaling",
+      "Multi-assistant AI chat platform with streaming responses over SSE"
     ],
-    stack: "NestJS · AWS · ElasticSearch · Redis · PostgreSQL · RabbitMQ · OpenAI · SSE"
+    stack: "NestJS · AWS Lambda · PostgreSQL · MongoDB · Elasticsearch · Redis · RabbitMQ · Nx · OpenAI API"
   },
   {
     when: "May 2023 — Jul 2024",
     co: "Hexide Digital",
     role: "Backend Developer",
-    tag: "Community monetization platform",
+    tag: "Learning management system (LMS)",
     bullets: [
-      "Migrated platform from Express.js to NestJS for improved architecture",
-      "Rewrote database queries — reduced response times by up to 4×",
-      "Shipped new monetization features"
+      "Migrated the platform from Express to NestJS for a cleaner, more scalable architecture",
+      "Rewrote database queries, cutting response times by up to 4x",
+      "Built the community and media features: posts, comments and reactions with moderation, networking and friend requests, search, and a separate media service for images and video on S3"
     ],
-    stack: "NestJS · Express · WebSocket · Redis · Stripe · PostgreSQL"
+    stack: "NestJS · Express · TypeORM · PostgreSQL · MongoDB · Redis · WebSocket · S3 · FFmpeg · Stripe"
   },
   {
     when: "2021 — May 2023",
     co: "CTS",
     role: "Lead Developer",
-    tag: "Digital items trading app",
+    tag: "Digital items trading software",
     bullets: [
-      "Led from inception — owned vision, architecture, and development end-to-end",
-      "Built client accounts, payments, subscriptions, and authentication",
-      "Shipped browser extensions, websites, backend services, and Telegram bots",
-      "Implemented CI/CD to streamline development"
+      "Led the product from inception: vision, architecture and delivery; organized the work of backend and frontend developers",
+      "Built 15+ services: real-time price parsers for four marketplaces, a fleet of Steam bots behind an inspect API, a Telegram bots gateway",
+      "Core API with accounts, subscriptions and payments",
+      "React browser extension, several websites, CI/CD and Docker Swarm deployments"
     ],
-    stack: "NestJS · Docker Swarm · Redis · MongoDB · PostgreSQL · React · WebExtensions"
+    stack: "NestJS · Express · MongoDB · PostgreSQL · Redis · Socket.IO · React · WebExtensions · Docker Swarm"
   },
   {
-    when: "2020 — 2021",
-    co: "Freelance",
+    when: "2020 — Now",
+    co: "Freelance / Contract",
     role: "Backend / Full Stack",
-    tag: "YouTube analytics · parsing · extensions",
+    tag: "B2B ERP · analytics · parsing · extensions · bots",
     bullets: [
-      "YouTube analytics platform + content scheduling tools",
-      "Marketplace parsing system with captcha solving, autobuy, extension + Telegram bots",
-      "Delivered multiple browser extensions for recurring clients"
+      "<a class=\"ext\" href=\"https://doorsbuilder.com\" target=\"_blank\" rel=\"noopener\" onclick=\"event.stopPropagation()\">Doors Builder<span>↗</span></a>, backend lead since Jun 2025: multi-tenant B2B ERP for door manufacturers and their dealer networks. Built the backend alone (30+ NestJS modules): orders, product configurator with pricing rules, inventory, tenant and dealer isolation, RBAC, 2FA, and tenant provisioning by cloning a donor organization",
+      "YouTube analytics platform for tracking channel and video performance",
+      "Content cross-posting service that collects posts from YouTube, Telegram, RSS and other sources and publishes them to Telegram",
+      "Marketplace parsing system with captcha solving and auto-buy, controlled through a Chrome extension and Telegram bots",
+      "Browser extensions: one-click wishlist saving, price monitoring for car listings, a price-watching wishlist with alerts"
     ],
-    stack: "Express · React-Admin · Supabase · Selenium · MongoDB · Grammy"
+    stack: "NestJS · Node.js · Express · PostgreSQL · TypeORM · Redis · MongoDB · Supabase · Selenium · React · Vue · WebExtensions · Telegram Bot API"
   },
   {
     when: "2018 — 2020",
@@ -1037,7 +1088,7 @@ const JOBS = [
     tag: "70K subscribers · 100M views",
     bullets: [
       "A hobby that grew into a full-time channel of 70K+ subs and 100M total views",
-      "Taught me shipping, schedules, and systems — all transferable to engineering"
+      "Taught me shipping, schedules, and systems, all transferable to engineering"
     ],
     stack: ""
   }
@@ -1258,17 +1309,19 @@ form.addEventListener('submit', async (e) => {
       run: (args) => {
         const f = args[0];
         if (f === 'about') {
-          print('Yuri Bilyk \u2014 backend developer, 6+ years.');
-          print('Currently: IT Dev Group. Previously: idevone, Hexide Digital, CTS.');
+          print('Yuri Bilyk, senior backend engineer, 6+ years.');
+          print('Currently: IT Dev Group, ERP and order management for Ace Hardware stores.');
+          print('Previously: Oravone, Hexide Digital, CTS (lead).');
           print('Before code: 70K-sub YouTube channel. Both taught me shipping.');
         } else if (f === 'skills' || f === 'stack') {
-          print('TypeScript \u00b7 Node (NestJS, Express, Fastify)');
+          print('TypeScript \u00b7 Node (NestJS, Express, Fastify) \u00b7 Go');
           print('PostgreSQL \u00b7 MySQL \u00b7 MongoDB \u00b7 Redis');
-          print('AWS (Lambda, ECS, S3, SQS) \u00b7 Docker \u00b7 Kubernetes');
-          print('RabbitMQ \u00b7 Stripe \u00b7 OAuth \u00b7 Sentry');
+          print('AWS (CDK, Lambda, ECS, SQS, S3, IoT Core, Bedrock) \u00b7 Docker');
+          print('RAG \u00b7 embeddings \u00b7 local open-weight models');
+          print('RabbitMQ \u00b7 BullMQ \u00b7 Stripe \u00b7 Sentry');
         } else if (f === 'cv' || f === 'CV_Yuri_Bilyk_Senior_Backend_Engineer.pdf') {
           print('opening cv\u2026', 'ok');
-          window.open('uploads/cv2.pdf', '_blank');
+          window.open('/CV_Yuri_Bilyk_Senior_Backend_Engineer.pdf', '_blank');
         } else if (!f) {
           print('usage: cat <about|skills|cv>', 'err');
         } else {
@@ -1276,7 +1329,7 @@ form.addEventListener('submit', async (e) => {
         }
       }
     },
-    whoami: { desc: 'who am i', run: () => print('yuri_bilyk \u2014 backend developer \u00b7 remote \u00b7 EU') },
+    whoami: { desc: 'who am i', run: () => print('yuri_bilyk \u00b7 senior backend engineer \u00b7 remote \u00b7 EU') },
     email:  { desc: 'copy email', run: async () => {
       try { await navigator.clipboard.writeText('me@yuron.dev'); print('me@yuron.dev \u2014 copied to clipboard', 'ok'); }
       catch { print('me@yuron.dev', 'ok'); }
@@ -1389,6 +1442,9 @@ window.addEventListener('message', e => {
 window.parent.postMessage({ type: '__edit_mode_available' }, '*');
 
 </script>
+
+<script src="https://ai-estimator.bestmoverscrm.com/embed.js"
+        data-company="saas-api-movers" async></script>
 
 </body>
 </html>
